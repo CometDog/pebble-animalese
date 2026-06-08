@@ -1,0 +1,35 @@
+{
+  "name": "animalese-test",
+  "author": "James Downs",
+  "version": "0.0.1",
+  "keywords": ["pebble-app"],
+  "private": true,
+  "dependencies": {},
+  "pebble": {
+    "displayName": "Animalese Test",
+    "uuid": "47ceda79-2f8f-45d5-8373-f62262e7252d",
+    "sdkVersion": "3",
+    "enableMultiJS": true,
+    "targetPlatforms": [
+      "emery",
+      "flint",
+      "gabbro"
+    ],
+    "watchapp": {
+      "watchface": false
+    },
+    "capabilities": ["microphone"],
+    "messageKeys": [
+      "dummy"
+    ],
+    "resources": {
+      "media": [
+        {
+          "type": "raw",
+          "name": "ANIMALESE_RAW",
+          "file": "animalese.raw"
+        }
+      ]
+    }
+  }
+}
